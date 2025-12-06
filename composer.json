@@ -1,0 +1,24 @@
+{
+  "name": "dave-liddament/phpstan-issue",
+  "description": "Demo to highlight a question",
+  "type": "phpstan-extension",
+  "require": {
+    "php":  "~8.3.0 || ~8.4.0",
+    "phpstan/phpstan": "^2.1.33"
+  },
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Demo\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Dave Liddament",
+      "email": "dave@lampbristol.com"
+    }
+  ],
+  "scripts": {
+    "analyse": "phpstan analyse --level 8 src"
+  }
+}
